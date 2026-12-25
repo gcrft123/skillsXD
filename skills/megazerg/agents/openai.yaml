@@ -1,0 +1,4 @@
+interface:
+  display_name: "Megazerg"
+  short_description: "Ignore usage limits and use any subagents that help"
+  default_prompt: "Use $megazerg on this task. Spend whatever helps."

@@ -8,6 +8,7 @@ A set of agent skills to help improve your coding. Each one is a folder with a `
 | --- | --- |
 | [create-ds](skills/create-ds) | Builds a design system out of an existing codebase. It treats the UI that's already there as ground truth, extracts tokens and components from it, builds the missing components in the same style, and ships an interactive guide page. Expect it to take 45 minutes to 2 hours. |
 | [deslop-writing](skills/deslop-writing) | Audits every piece of user-facing text in an app (buttons, errors, tooltips, empty states, toasts) and flags anything unclear, wordy, leaking internals, or sounding AI-written. It shows a table of current and recommended text and asks before changing any file. |
+| [megazerg](skills/megazerg) | Lets the main agent ignore plan usage limits and run as many subagents as the task benefits from, on any model at any effort. Invoke the skill or say "megazerg" to turn it on. The agent decides whether a swarm helps (small or sequential tasks still get done by one agent) and asks before anything billed separately from your plans. |
 | [orient](skills/orient) | A read-only pass over a repo that reports what's built, what's in progress, a prioritized list of next steps, and anything that needs attention right away. |
 | [usage](skills/usage) | Reports what a T3 Code thread or a single Claude Code, Codex, Grok, Cursor, or Pi session cost: tokens, cache use, plan limits, per-turn breakdowns, and extras like web searches and paid APIs. Renders as an interactive page. |
 
